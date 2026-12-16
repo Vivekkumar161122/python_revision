@@ -5,6 +5,8 @@
 4. As it is unordered we cannot do indexing.
 5. Mutable objects are not allowed in the set.
 '''
+ 
+# In python, True == 1 and False == 0
 
 s1 = {6,9.4, 72, "Hello"}
 s2 = {True, 1, 0, False}
