@@ -9,6 +9,7 @@ for a,b,c in zip (l1,t1,s1):
   print(a,b,c)
 
 '''
+Output: 
 10  60  V
 20  70  i
 30  80  r
