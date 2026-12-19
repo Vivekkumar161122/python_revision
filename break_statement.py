@@ -7,3 +7,5 @@ for item in l1:
         break
     Total += item
 print(Total)
+
+# Output: 190
