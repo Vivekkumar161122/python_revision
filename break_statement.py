@@ -1,7 +1,8 @@
 # Break Statement
 
 '''
-whenever the break statement get executed, it immediately terminates the loop and comeout of the loop. In this the break statement the loop gets terminated once the total crosses 100
+Whenever the break statement get executed, it immediately terminates the loop and comeout of the loop. 
+In this the break statement the loop gets terminated once the total crosses 100.
 '''
 
 l1 = [40,10,20,30,90,70,15]
