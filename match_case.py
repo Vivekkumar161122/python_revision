@@ -9,7 +9,7 @@ match day:
         print("weekend")
     case "Monday":
         print("First day")
-    case " ":
+    case _:
         print("Other day")
 
 # Output: First Day
