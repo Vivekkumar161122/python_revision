@@ -12,4 +12,4 @@ match day:
     case " ":
         print("Other day")
 
-# Output: Monday
+# Output: First Day
