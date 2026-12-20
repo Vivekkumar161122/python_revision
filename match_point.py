@@ -1,4 +1,4 @@
-# Match Case: matches the pattern and once the pattern matches it doesn't cehck the another.
+# Match Case: matches the pattern and once the pattern matches it doesn't check the another. It will stop the comparing.
 
 point = (1,2)
 match point:
