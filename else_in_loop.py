@@ -9,4 +9,4 @@ for item in l1:
     break
   print(item)
 else:
-  print("Else block"]
+  print("Else block")
