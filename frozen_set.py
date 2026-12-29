@@ -5,6 +5,7 @@
 4. No Slicing
 5. Immutable
 6. Only Immutable objects are allowed
+7. It cannot use update method
 '''
 
 
