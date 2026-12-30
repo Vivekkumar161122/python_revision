@@ -1,0 +1,7 @@
+def test():
+  print("welcome to python")
+  l1 = [10,20,30,40,50]
+  return l1
+
+a = test() # when we put "()" kinds of brackets after a function that stands that we are calling a function.
+print(a)
