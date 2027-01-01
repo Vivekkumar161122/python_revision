@@ -42,13 +42,11 @@ y(6)  # output: 54
 
 ===========================================================================================================================================================================================================================================
 
-'''
-in this there was the outer loop in which there is inner loop defined then non
-'''
 def outer():
     a = 5
     def inner():
         nonlocal a
         a = a + 1
-    
-    
+    inner() # runs inner()
+    print(a) # output:6 
+outer() #runs outer()
