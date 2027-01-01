@@ -1,0 +1,12 @@
+'''
+Nested function is a function which is defined inside another function. The outer function can be call the inner function.
+The inner function can access the variable and argument of outer function.
+'''
+
+def outer():
+    a = 10
+    b = 5
+    def inner():
+        print(a,b) 
+    inner()
+outer() # output: 10,5
