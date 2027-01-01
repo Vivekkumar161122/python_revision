@@ -13,6 +13,9 @@ outer() # output: 10,5
 
 ==========================================================================================================================================================================================================================================
 
+'''
+the inner fucntion remembers the values of outer function which is called as closure property
+'''
 def varun():
     x = 5
     def piyush():
@@ -20,3 +23,4 @@ def varun():
     return piyush
 a = varun()
 print(a()) # 5
+
