@@ -39,5 +39,16 @@ double = multiplier(2)
 double(7) # output: 14
 y = multiplier(9)
 y(6)  # output: 54
+
+===========================================================================================================================================================================================================================================
+
+'''
+in this there was the outer loop in which there is inner loop defined then non
+'''
+def outer():
+    a = 5
+    def inner():
+        nonlocal a
+        a = a + 1
     
     
