@@ -24,3 +24,20 @@ def varun():
 a = varun()
 print(a()) # 5
 
+===========================================================================================================================================================================================================================================
+
+'''
+inner function can access the value of the outer function but cannot modify the outer function.
+'''
+
+def multiplier(factor):
+    def multiply_by(x):
+        print(x*factor)
+    return multiply_by
+
+double = multiplier(2)
+double(7)
+y = multiplier(9)
+y(6)
+    
+    
