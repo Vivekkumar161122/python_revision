@@ -36,8 +36,8 @@ def multiplier(factor):
     return multiply_by
 
 double = multiplier(2)
-double(7)
+double(7) # output: 14
 y = multiplier(9)
-y(6)
+y(6)  # output: 54
     
     
